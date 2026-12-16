@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#176b68">
+  <title>Neighbourhood Nutrition Detectives</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section id="welcomeScreen" class="screen welcome-screen">
+      <div class="brand-pill">🔎 5 neighbourhood mysteries</div>
+      <img class="hero-team" src="assets/detective-team.png" alt="Five cheerful older adult nutrition detectives">
+      <div class="welcome-copy">
+        <p class="eyebrow">Case files are open!</p>
+        <h1>Neighbourhood<br><span>Nutrition Detectives</span></h1>
+        <p>Study the clues, choose a practical food solution and learn something useful with every case.</p>
+        <button id="startButton" class="primary-button">Start investigating <span>→</span></button>
+        <p class="small-note">About 5 minutes · Lacto-ovo vegetarian examples · No account needed</p>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="screen game-screen" hidden>
+      <header class="game-header">
+        <button id="homeButton" class="icon-button" aria-label="Return to start">⌂</button>
+        <div class="progress-wrap">
+          <div class="progress-label"><span id="caseCounter">Case 1 of 5</span><span id="scoreCounter">0 badges</span></div>
+          <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+        </div>
+      </header>
+
+      <article class="case-card">
+        <div class="case-top">
+          <div id="avatar" class="avatar" aria-hidden="true"></div>
+          <div>
+            <p id="caseTag" class="case-tag"></p>
+            <h2 id="caseTitle"></h2>
+          </div>
+        </div>
+
+        <div id="speechBubble" class="speech-bubble"></div>
+
+        <section class="clue-board" aria-labelledby="clueHeading">
+          <h3 id="clueHeading">🔍 What you discovered</h3>
+          <div id="clueList" class="clue-list"></div>
+        </section>
+
+        <section class="question-section">
+          <p class="question-label">Solve the case</p>
+          <h3 id="questionText"></h3>
+          <div id="answerList" class="answer-list"></div>
+        </section>
+      </article>
+    </section>
+
+    <section id="resultScreen" class="screen result-screen" hidden>
+      <div id="resultIcon" class="result-icon"></div>
+      <p id="resultLabel" class="eyebrow"></p>
+      <h2 id="resultTitle"></h2>
+      <p id="resultExplanation" class="result-explanation"></p>
+      <div id="learningCard" class="learning-card"></div>
+      <button id="nextButton" class="primary-button">Next case <span>→</span></button>
+    </section>
+
+    <section id="finishScreen" class="screen finish-screen" hidden>
+      <div class="confetti" aria-hidden="true">🎉 ✨ 🥦 🔎 🍎 ✨</div>
+      <div class="badge-medallion">🏅</div>
+      <p class="eyebrow">All five cases solved</p>
+      <h2>Certified Nutrition Detective!</h2>
+      <p id="finalScore" class="final-score"></p>
+      <div id="finalMessage" class="final-message"></div>
+      <div class="takeaway-card">
+        <h3>Your detective checklist</h3>
+        <ul>
+          <li>🥚 Include protein in every main meal.</li>
+          <li>🥦 Pair fibre-rich foods with enough fluid.</li>
+          <li>💧 Drink regularly—even before feeling thirsty.</li>
+          <li>🥣 Use less soup, gravy and sauce for less sodium.</li>
+          <li>🥤 Choose water or Nutri-Grade A/B drinks more often.</li>
+        </ul>
+      </div>
+      <button id="replayButton" class="primary-button">Play again ↻</button>
+      <p class="disclaimer">General education only. Individual needs may differ, especially with medical conditions or fluid restrictions.</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
