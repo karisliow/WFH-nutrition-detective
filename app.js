@@ -145,8 +145,8 @@ function answerCase(index) {
   const correct = item.answers[index].correct === true;
   if (correct) score += 1;
   document.querySelector('#resultIcon').textContent = correct ? '🏅' : '💡';
-  document.querySelector('#resultLabel').textContent = correct ? 'Case solved!' : 'New clue discovered';
-  document.querySelector('#resultTitle').textContent = correct ? 'Sharp detective work!' : 'Good investigation!';
+  document.querySelector('#resultLabel').textContent = correct ? 'Case solved!' : 'Not quite';
+  document.querySelector('#resultTitle').textContent = correct ? 'Sharp detective work!' : 'Good try!';
   document.querySelector('#resultExplanation').textContent = correct
     ? item.explanation
     : `The strongest answer was “${item.answers.find(answer => answer.correct).title}”. ${item.explanation}`;
