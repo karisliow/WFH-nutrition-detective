@@ -13,7 +13,7 @@ const cases = [
     answers: [
       { icon: '🥚', title: 'Egg and tofu', note: 'Add them to the porridge', correct: true },
       { icon: '🍚', title: 'Another bowl of porridge', note: 'A larger portion of the same food' },
-      { icon: '🥨', title: 'More preserved vegetables', note: 'Add extra salty toppings' }
+      { icon: '🥬', title: 'More preserved vegetables', note: 'Add extra salty toppings' }
     ],
     explanation: 'Egg and tofu add protein to a breakfast that is otherwise mainly carbohydrate.',
     learning: '<strong>Detective note:</strong> Older adults should include protein-rich food in every main meal. Protein supports muscle mass, strength and everyday function.'
